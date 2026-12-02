@@ -20206,3 +20206,56 @@ fecha,hora,puerto,mmsi,nombre,distancia_m,zona
 2026-12-02,22:00:21,Terminal Zarate S.A.,311001248,,102.4,Braga
 2026-12-02,22:00:21,Delta Dock S.A.,636017264,,113.2,Braga
 2026-12-02,22:00:21,R.h.a.s.a. - Pobater,701006513,,156.9,Braga
+2026-12-02,22:10:26,Puerto Diamante,701006803,ANTONIO PUGLIESE,453.3,SanLorenzo
+2026-12-02,22:10:26,Cargill S.A. Punta Alvear,636014610,ORIENT PEARL,443.2,SanLorenzo
+2026-12-02,22:10:26,Vicentin S.A.I.C,563158100,MOCKINGBIRD,184.1,SanLorenzo
+2026-12-02,22:10:26,Central Termoeléctrica Timbués Renova,667002312,RIZIK BEY,141.3,SanLorenzo
+2026-12-02,22:10:26,Puerto Rosario S. A. Terminal 1,710027240,MERCOSUL ITAJAI,79.6,SanLorenzo
+2026-12-02,22:10:26,Mosaic S.A. Muelle De Fertilizantes,477195600,MOUNT HIKURANGI,182.7,SanLorenzo
+2026-12-02,22:10:26,Cargill S.A. Punta Alvear,538005259,AZTECA,107.5,SanLorenzo
+2026-12-02,22:10:26,Louis Dreyfus y Cia. Ltda. Muelle Aceitero,538012031,LEVANTE M,218.2,SanLorenzo
+2026-12-02,22:10:26,Unidad VI Servicios Portuarios S.A.,314312000,PILION,190.4,SanLorenzo
+2026-12-02,22:10:26,Cargill S.A. Muelle Quebracho,538009354,SSI PRUDENT,215.1,SanLorenzo
+2026-12-02,22:10:26,Cargill S.A. Villa Gdor. Gálvez,255915747,AEOLIAN FORTUNE,317.2,SanLorenzo
+2026-12-02,22:10:26,Terminal Chacabuco YPF,701001307,MAX DREAM,99.0,SanLorenzo
+2026-12-02,22:10:26,Aceitera General Deheza,538008935,GLAD YOUNG,241.4,SanLorenzo
+2026-12-02,22:10:26,Louis Dreyfus y Cia. Ltda. Timbúes,249686000,MILOS I,356.2,SanLorenzo
+2026-12-02,22:10:26,YPF Fluvial,701001056,ENRICO H,113.6,SanLorenzo
+2026-12-02,22:10:26,Unidad VII Servicios Portuarios S.A.,636092952,MOONBEAM,106.9,SanLorenzo
+2026-12-02,22:10:26,A.c.a. Coop. Ltda.,636018669,VITAKOSMOS,110.8,SanLorenzo
+2026-12-02,22:10:26,Molinos Rí­o De La Plata,755241100,PENELOPE,109.0,SanLorenzo
+2026-12-02,22:10:26,Axion San Lorenzo,755018000,CAPTAIN BILBO,145.1,SanLorenzo
+2026-12-02,22:10:26,Puerto Rosario,645270000,DN 75,173.7,SanLorenzo
+2026-12-02,22:10:26,Terminal 6 S.A. Muelle Sur,205516000,GOLDEN STAR,143.6,SanLorenzo
+2026-12-02,22:10:26,Cofco Internacional Argentina S.A.,477271700,GNG CONCORD2,148.3,SanLorenzo
+2026-12-02,22:10:26,Terminal Chacabuco YPF,701001307,,99.0,Rosario
+2026-12-02,22:10:26,Cargill S.A. Punta Alvear,636014610,ORIENT PEARL,443.2,Rosario
+2026-12-02,22:10:26,Vicentin S.A.I.C,563158100,MOCKINGBIRD,184.1,Rosario
+2026-12-02,22:10:26,Puerto Rosario S. A. Terminal 1,710027240,MERCOSUL ITAJAI,79.6,Rosario
+2026-12-02,22:10:26,Siderar S.A. Muelle Comercial,538012733,,476.4,Rosario
+2026-12-02,22:10:26,Mosaic S.A. Muelle De Fertilizantes,477195600,MOUNT HIKURANGI,182.7,Rosario
+2026-12-02,22:10:26,Cargill S.A. Punta Alvear,538005259,,107.5,Rosario
+2026-12-02,22:10:26,Louis Dreyfus y Cia. Ltda. Muelle Aceitero,538012031,LEVANTE M,218.2,Rosario
+2026-12-02,22:10:26,Unidad VI Servicios Portuarios S.A.,314312000,PILION,190.4,Rosario
+2026-12-02,22:10:26,Cargill S.A. Muelle Quebracho,538009354,SSI PRUDENT,215.1,Rosario
+2026-12-02,22:10:26,Cargill S.A. Villa Gdor. Gálvez,255915747,AEOLIAN FORTUNE,317.2,Rosario
+2026-12-02,22:10:26,Aceitera General Deheza,538008935,GLAD YOUNG,241.4,Rosario
+2026-12-02,22:10:26,Unidad VII Servicios Portuarios S.A.,636092952,MOONBEAM,106.9,Rosario
+2026-12-02,22:10:26,A.c.a. Coop. Ltda.,636018669,VITAKOSMOS,110.8,Rosario
+2026-12-02,22:10:26,Servicios Portuarios - Unidad I,701006242,JILGUERO 1,293.5,Rosario
+2026-12-02,22:10:26,Molinos Rí­o De La Plata,755241100,PENELOPE,109.0,Rosario
+2026-12-02,22:10:26,Puerto Villa Constitución Unidad II,701006679,,76.6,Rosario
+2026-12-02,22:10:26,Axion San Lorenzo,755018000,CAPTAIN BILBO,145.1,Rosario
+2026-12-02,22:10:26,Cofco Internacional Argentina S.A.,477271700,GNG CONCORD2,148.3,Rosario
+2026-12-02,22:10:26,Puerto Rosario,645270000,DN 75,173.7,Rosario
+2026-12-02,22:10:26,Puerto Zárate,563710000,POLARIS LEADER,170.0,DelGuazu
+2026-12-02,22:10:26,R.h.a.s.a. - Pobater,701006318,MAMACOTA,155.7,DelGuazu
+2026-12-02,22:10:26,Esso S.a.p.a.,701006327,SAN ANTONIO,60.4,DelGuazu
+2026-12-02,22:10:26,Terminal Portuaria Del Guazú,351916000,TREASURE STAR,364.9,DelGuazu
+2026-12-02,22:10:26,Terminal Zarate S.A.,255915644,NORDCHEETAH,106.1,DelGuazu
+2026-12-02,22:10:26,Terminal Zarate S.A.,311001248,SISKIN ARROW,108.8,DelGuazu
+2026-12-02,22:10:26,Esso S.a.p.a.,538013046,,400.4,DelGuazu
+2026-12-02,22:10:26,Delta Dock S.A.,636017264,ALKYONIS,116.7,DelGuazu
+2026-12-02,22:10:26,Delta Dock S.A.,636017264,,112.3,Braga
+2026-12-02,22:10:26,Puerto Zárate,563710000,,169.8,Braga
+2026-12-02,22:10:26,Puerto Dock Sud,701124000,JULIO A,196.1,Braga
