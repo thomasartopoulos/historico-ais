@@ -66529,3 +66529,102 @@ fecha,hora,puerto,mmsi,nombre,distancia_m,zona
 2026-12-07,05:40:16,Maripasa S.A.,755001631,DON LUCHO,280.4,Braga
 2026-12-07,05:40:16,Terminal Portuaria Del Guazú,311001248,,461.3,Braga
 2026-12-07,05:40:16,R.h.a.s.a. - Pobater,701006513,AMANCAY,161.1,Braga
+2026-12-07,05:50:25,Terminal Portuaria Del Guazú,311001248,,460.7,SanLorenzo
+2026-12-07,05:50:25,Cargill S.A. Muelle Quebracho,538010334,STELIOS T,188.0,SanLorenzo
+2026-12-07,05:50:25,Terminal 6 S.A. Muelle Sur,414725000,SHENG PING HAI,153.7,SanLorenzo
+2026-12-07,05:50:25,ADM Agro Terminal El Tránsito,701006742,DON JUAN N,285.8,SanLorenzo
+2026-12-07,05:50:25,Molinos Rí­o De La Plata,563169800,RUBY,374.8,SanLorenzo
+2026-12-07,05:50:25,Cargill S.A. Punta Alvear,232012490,BERGE SNAEFELL,102.7,SanLorenzo
+2026-12-07,05:50:25,Vicentin S.A.I.C,356195000,NV MINERVA,177.5,SanLorenzo
+2026-12-07,05:50:25,Terminal Chacabuco YPF,701001324,HALCON,117.3,SanLorenzo
+2026-12-07,05:50:25,Bunge - La Plata Cereal S.A.,311055300,KOSZALIN,178.0,SanLorenzo
+2026-12-07,05:50:25,Cargill S.A. Villa Gdor. Gálvez,219897000,TORM ALEXANDRA,306.7,SanLorenzo
+2026-12-07,05:50:25,Cofco S.A.,215521000,ADELINA,151.3,SanLorenzo
+2026-12-07,05:50:25,Puerto Buenos Aires,310865000,,377.1,SanLorenzo
+2026-12-07,05:50:25,Central Termoeléctrica Timbués Renova,205817000,BOCHEM MUMBAI,139.1,SanLorenzo
+2026-12-07,05:50:25,Shell C.a.p.s.a.,701138000,POLARIS,197.6,SanLorenzo
+2026-12-07,05:50:25,Louis Dreyfus y Cia. Ltda. Timbúes,538011160,FRANBO BRAVE,342.4,SanLorenzo
+2026-12-07,05:50:25,Esso S.a.p.a.,538009801,,445.1,SanLorenzo
+2026-12-07,05:50:25,R.h.a.s.a. - Pobater,701006318,MAMACOTA,160.2,SanLorenzo
+2026-12-07,05:50:25,Unidad VII Servicios Portuarios S.A.,636020417,STAR VIRGINIA,111.5,SanLorenzo
+2026-12-07,05:50:25,Puerto Villa Constitución Unidad III,645806000,PINTA,122.0,SanLorenzo
+2026-12-07,05:50:25,Puerto Ibicuy,538006287,,78.7,SanLorenzo
+2026-12-07,05:50:25,Cofco Internacional Argentina S.A.,636017415,CHRYSSA K,142.7,SanLorenzo
+2026-12-07,05:50:25,Bunge - La Plata Cereal S.A. Muelle Dempa,353732000,ATLAS S,121.6,SanLorenzo
+2026-12-07,05:50:25,Terminal Chacabuco YPF,701001307,MAX DREAM,101.6,SanLorenzo
+2026-12-07,05:50:25,Euroamercia S.A.,248044000,MAJESTIC NESRIN,145.6,SanLorenzo
+2026-12-07,05:50:25,Puerto Rosario S.A. Terminal 2,720671000,IB ROSARIO,88.1,SanLorenzo
+2026-12-07,05:50:25,YPF Fluvial,701170000,MAKENITA H,127.4,SanLorenzo
+2026-12-07,05:50:25,Louis Dreyfus y Cia. Ltda. Muelle Aceitero,219031666,INDONESIAN BULKER,218.6,SanLorenzo
+2026-12-07,05:50:25,Muelle Alumbrera,538005788,HAFNIA AZOTIC,175.9,SanLorenzo
+2026-12-07,05:50:25,R.h.a.s.a. - Pobater,701006513,AMANCAY,159.5,SanLorenzo
+2026-12-07,05:50:25,Louis Dreyfus y Cia. Ltda. Timbúes,755999997,VERONICA V,120.9,SanLorenzo
+2026-12-07,05:50:25,Cofco S.A.,701006396,VB RECOLETA,223.6,SanLorenzo
+2026-12-07,05:50:25,Cargill S.A. Villa Gdor. Gálvez,755024000,RE CAVALIER XII,187.2,SanLorenzo
+2026-12-07,05:50:25,Servicios Portuarios - Unidad I,701006242,JILGUERO 1,222.1,SanLorenzo
+2026-12-07,05:50:25,Puerto Rosario,645270000,DN 75,206.1,SanLorenzo
+2026-12-07,05:50:25,Zona Franca Boliviana,701001404,GUAZU PUCU,170.1,SanLorenzo
+2026-12-07,05:50:25,Petrobras - Oil Combustible,701006443,MAYU,161.2,SanLorenzo
+2026-12-07,05:50:25,Louis Dreyfus y Cia. Ltda. Muelle Aceitero,755703668,URUTAU,182.8,SanLorenzo
+2026-12-07,05:50:25,Central Termoeléctrica Timbués Renova,563301600,ILLOVO RIVER,284.6,SanLorenzo
+2026-12-07,05:50:25,Maripasa S.A.,755001631,DON LUCHO,279.3,SanLorenzo
+2026-12-07,05:50:25,Cargill S.A. Muelle Quebracho,538010334,STELIOS T,188.0,Rosario
+2026-12-07,05:50:25,Terminal 6 S.A. Muelle Sur,414725000,SHENG PING HAI,153.7,Rosario
+2026-12-07,05:50:25,Central Termoeléctrica Timbués Renova,205817000,BOCHEM MUMBAI,140.9,Rosario
+2026-12-07,05:50:25,ADM Agro Terminal El Tránsito,701006742,,285.8,Rosario
+2026-12-07,05:50:25,Terminal Portuaria Del Guazú,311001248,,460.6,Rosario
+2026-12-07,05:50:25,Terminal Zarate S.A.,373640000,PIPIT ARROW,119.0,Rosario
+2026-12-07,05:50:25,Molinos Rí­o De La Plata,563169800,RUBY,374.8,Rosario
+2026-12-07,05:50:25,Cargill S.A. Punta Alvear,232012490,BERGE SNAEFELL,102.7,Rosario
+2026-12-07,05:50:25,Bunge - La Plata Cereal S.A.,311055300,KOSZALIN,178.0,Rosario
+2026-12-07,05:50:25,Cargill S.A. Villa Gdor. Gálvez,219897000,TORM ALEXANDRA,306.7,Rosario
+2026-12-07,05:50:25,Cofco S.A.,215521000,ADELINA,151.3,Rosario
+2026-12-07,05:50:25,Puerto Buenos Aires,310865000,,377.1,Rosario
+2026-12-07,05:50:25,Shell C.a.p.s.a.,701138000,,197.6,Rosario
+2026-12-07,05:50:25,Louis Dreyfus y Cia. Ltda. Timbúes,538011160,FRANBO BRAVE,342.4,Rosario
+2026-12-07,05:50:25,Esso S.a.p.a.,538009801,,445.1,Rosario
+2026-12-07,05:50:25,R.h.a.s.a. - Pobater,701006318,MAMACOTA,160.2,Rosario
+2026-12-07,05:50:25,Unidad VII Servicios Portuarios S.A.,636020417,STAR VIRGINIA,111.5,Rosario
+2026-12-07,05:50:25,Puerto San Nicolás,311002244,SHUN FU FA,71.0,Rosario
+2026-12-07,05:50:25,Puerto Villa Constitución Unidad III,645806000,PINTA,122.0,Rosario
+2026-12-07,05:50:25,Puerto Ibicuy,538006287,,78.7,Rosario
+2026-12-07,05:50:25,Cofco Internacional Argentina S.A.,636017415,CHRYSSA K,142.7,Rosario
+2026-12-07,05:50:25,Bunge - La Plata Cereal S.A. Muelle Dempa,353732000,ATLAS S,121.6,Rosario
+2026-12-07,05:50:25,Euroamercia S.A.,248044000,MAJESTIC NESRIN,145.6,Rosario
+2026-12-07,05:50:25,Puerto Rosario S.A. Terminal 2,720671000,IB ROSARIO,88.1,Rosario
+2026-12-07,05:50:25,YPF Fluvial,701170000,MAKENITA H,127.4,Rosario
+2026-12-07,05:50:25,Louis Dreyfus y Cia. Ltda. Muelle Aceitero,219031666,INDONESIAN BULKER,218.6,Rosario
+2026-12-07,05:50:25,Muelle Alumbrera,538005788,HAFNIA AZOTIC,175.9,Rosario
+2026-12-07,05:50:25,R.h.a.s.a. - Pobater,701006513,AMANCAY,159.5,Rosario
+2026-12-07,05:50:25,Louis Dreyfus y Cia. Ltda. Timbúes,755999997,VERONICA V,120.9,Rosario
+2026-12-07,05:50:25,Cofco S.A.,701006396,VB RECOLETA,223.6,Rosario
+2026-12-07,05:50:25,Cargill S.A. Villa Gdor. Gálvez,755024000,RE CAVALIER XII,187.2,Rosario
+2026-12-07,05:50:25,Servicios Portuarios - Unidad I,701006242,JILGUERO 1,222.1,Rosario
+2026-12-07,05:50:25,Puerto Rosario,645270000,DN 75,206.1,Rosario
+2026-12-07,05:50:25,Zona Franca Boliviana,701001404,GUAZU PUCU,170.1,Rosario
+2026-12-07,05:50:25,Petrobras - Oil Combustible,701006443,MAYU,161.2,Rosario
+2026-12-07,05:50:25,Louis Dreyfus y Cia. Ltda. Muelle Aceitero,755703668,URUTAU,182.8,Rosario
+2026-12-07,05:50:25,Central Termoeléctrica Timbués Renova,563301600,ILLOVO RIVER,284.6,Rosario
+2026-12-07,05:50:25,Maripasa S.A.,755001631,DON LUCHO,279.3,Rosario
+2026-12-07,05:50:25,Terminal Zarate S.A.,373640000,PIPIT ARROW,121.2,DelGuazu
+2026-12-07,05:50:25,Unidad VII Servicios Portuarios S.A.,636020417,,107.7,DelGuazu
+2026-12-07,05:50:25,Cargill S.A. Villa Gdor. Gálvez,755024000,,186.0,DelGuazu
+2026-12-07,05:50:25,Puerto Buenos Aires,310865000,MAJESTIC PRINCESS,377.1,DelGuazu
+2026-12-07,05:50:25,Esso S.a.p.a.,538009801,HELIOS,445.1,DelGuazu
+2026-12-07,05:50:25,R.h.a.s.a. - Pobater,701006318,MAMACOTA,160.2,DelGuazu
+2026-12-07,05:50:25,Puerto Ibicuy,538006287,FIORA TOPIC,78.7,DelGuazu
+2026-12-07,05:50:25,Euroamercia S.A.,248044000,MAJESTIC NESRIN,145.6,DelGuazu
+2026-12-07,05:50:25,R.h.a.s.a. - Pobater,701006513,AMANCAY,159.5,DelGuazu
+2026-12-07,05:50:25,Terminal Portuaria Del Guazú,311001248,SISKIN ARROW,461.5,DelGuazu
+2026-12-07,05:50:25,Maripasa S.A.,755001631,DON LUCHO,279.3,DelGuazu
+2026-12-07,05:50:25,R.h.a.s.a. - Pobater,701006318,MAMACOTA,157.8,Braga
+2026-12-07,05:50:25,Puerto Ibicuy,538006287,FIORA TOPIC,77.1,Braga
+2026-12-07,05:50:25,Euroamercia S.A.,248044000,MAJESTIC NESRIN,144.7,Braga
+2026-12-07,05:50:25,Terminal Zarate S.A.,636025361,MSC RUTH F,95.3,Braga
+2026-12-07,05:50:25,Puerto Buenos Aires,701001183,,267.2,Braga
+2026-12-07,05:50:25,Puerto Buenos Aires,310865000,MAJESTIC PRINCESS,378.2,Braga
+2026-12-07,05:50:25,Puerto Zárate,701006448,,33.2,Braga
+2026-12-07,05:50:25,Esso S.a.p.a.,538009801,HELIOS,446.0,Braga
+2026-12-07,05:50:25,Maripasa S.A.,755001631,DON LUCHO,280.4,Braga
+2026-12-07,05:50:25,Terminal Portuaria Del Guazú,311001248,,461.3,Braga
+2026-12-07,05:50:25,R.h.a.s.a. - Pobater,701006513,AMANCAY,161.1,Braga
