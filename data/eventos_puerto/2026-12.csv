@@ -125001,3 +125001,53 @@ fecha,hora,puerto,mmsi,nombre,distancia_m,zona
 2026-12-12,13:20:11,Puerto Dock Sud,352001682,,194.5,Braga
 2026-12-12,13:20:11,R.h.a.s.a. - Pobater,755004738,,372.2,Braga
 2026-12-12,13:20:11,Esso S.a.p.a.,701137000,PUNTA PIRAMIDES,449.5,Braga
+2026-12-12,13:30:13,Shell C.a.p.s.a.,701124000,JULIO A,177.8,SanLorenzo
+2026-12-12,13:30:13,Muelle Alumbrera,563054100,,178.1,SanLorenzo
+2026-12-12,13:30:13,Cargill S.A. Punta Alvear,563238500,NITAYA NAREE,111.8,SanLorenzo
+2026-12-12,13:30:13,Cargill S.A. Villa Gdor. Gálvez,352005859,CRISTALLINA,298.6,SanLorenzo
+2026-12-12,13:30:13,Cofco S.A.,636021579,BUNUN TREASURE,134.2,SanLorenzo
+2026-12-12,13:30:13,Unidad VII Servicios Portuarios S.A.,352002256,ALERCE,90.6,SanLorenzo
+2026-12-12,13:30:13,Central Termoeléctrica Timbués Renova,538010081,PORT FUKUOKA,286.5,SanLorenzo
+2026-12-12,13:30:13,Vicentin S.A.I.C,352002238,SPRING LOTUS,188.7,SanLorenzo
+2026-12-12,13:30:13,Terminal Chacabuco YPF,701001324,HALCON,118.1,SanLorenzo
+2026-12-12,13:30:13,Louis Dreyfus y Cia. Ltda. Timbúes,352004705,MERCURY ISLAND,351.5,SanLorenzo
+2026-12-12,13:30:13,Cargill S.A. Muelle Quebracho,248721000,VITOSHA,202.4,SanLorenzo
+2026-12-12,13:30:13,Cofco Internacional Argentina S.A.,538007036,TIDE JUPITER,155.1,SanLorenzo
+2026-12-12,13:30:13,Unidad VI Servicios Portuarios S.A.,538007660,ADVENTURER,184.6,SanLorenzo
+2026-12-12,13:30:13,Molinos Rí­o De La Plata,701001114,IGUAZU,47.2,SanLorenzo
+2026-12-12,13:30:13,Puerto Rosario S. A. Terminal 1,477754600,MAERSK VENEZIA,68.8,SanLorenzo
+2026-12-12,13:30:13,Terminal 6 S.A. Muelle Sur,212921000,PANAMAX CHRISTINA,162.8,SanLorenzo
+2026-12-12,13:30:13,Terminal Chacabuco YPF,701001307,MAX DREAM,101.4,SanLorenzo
+2026-12-12,13:30:13,Bunge - La Plata Cereal S.A. Muelle Dempa,538010087,V BROS,131.4,SanLorenzo
+2026-12-12,13:30:13,Central Termoeléctrica Timbués Renova,352002453,MINIMATA,165.9,SanLorenzo
+2026-12-12,13:30:13,Cofco S.A.,701001024,ALBERTO CACHIARELLI,358.6,SanLorenzo
+2026-12-12,13:30:13,Bunge - La Plata Cereal S.A.,538011212,HARILAOS JUNIOR,182.6,SanLorenzo
+2026-12-12,13:30:13,Central Termoeléctrica Timbués Renova,538010081,,286.5,Rosario
+2026-12-12,13:30:13,Puerto Villa Constitución Unidad III,701006107,BENICIO S,79.4,Rosario
+2026-12-12,13:30:13,Unidad VII Servicios Portuarios S.A.,352002256,ALERCE,90.2,Rosario
+2026-12-12,13:30:13,Vicentin S.A.I.C,352002238,SPRING LOTUS,187.2,Rosario
+2026-12-12,13:30:13,Louis Dreyfus y Cia. Ltda. Timbúes,352004705,MERCURY ISLAND,353.0,Rosario
+2026-12-12,13:30:13,Louis Dreyfus y Cia. Ltda. Muelle Aceitero,354273000,SIROCO,222.5,Rosario
+2026-12-12,13:30:13,Cargill S.A. Muelle Quebracho,248721000,,202.5,Rosario
+2026-12-12,13:30:13,Unidad VI Servicios Portuarios S.A.,538007660,ADVENTURER,185.2,Rosario
+2026-12-12,13:30:13,Cofco Internacional Argentina S.A.,538007036,TIDE JUPITER,153.4,Rosario
+2026-12-12,13:30:13,Shell C.a.p.s.a.,701124000,,176.8,Rosario
+2026-12-12,13:30:13,Puerto Rosario S. A. Terminal 1,477754600,MAERSK VENEZIA,69.3,Rosario
+2026-12-12,13:30:13,Terminal 6 S.A. Muelle Sur,212921000,,158.6,Rosario
+2026-12-12,13:30:13,Bunge - La Plata Cereal S.A. Muelle Dempa,538010087,V BROS,131.2,Rosario
+2026-12-12,13:30:13,Central Termoeléctrica Timbués Renova,352002453,,165.7,Rosario
+2026-12-12,13:30:13,Bunge - La Plata Cereal S.A.,538011212,HARILAOS JUNIOR,178.7,Rosario
+2026-12-12,13:30:13,Cargill S.A. Punta Alvear,563238500,NITAYA NAREE,108.4,Rosario
+2026-12-12,13:30:13,Cargill S.A. Villa Gdor. Gálvez,352005859,CRISTALLINA,291.3,Rosario
+2026-12-12,13:30:13,Cofco S.A.,701001024,ALBERTO CACHIARELLI,359.4,Rosario
+2026-12-12,13:30:13,Terminal Zarate S.A.,255806288,BBC WASHINGTON,109.7,DelGuazu
+2026-12-12,13:30:13,Terminal Portuaria Del Guazú,311001248,SISKIN ARROW,467.7,DelGuazu
+2026-12-12,13:30:13,Puerto Zárate,247293300,GRANDE GUINEA,103.2,DelGuazu
+2026-12-12,13:30:13,R.h.a.s.a. - Pobater,701006318,MAMACOTA,158.3,DelGuazu
+2026-12-12,13:30:13,Delta Dock S.A.,352004080,DUCHESS LILY,137.6,DelGuazu
+2026-12-12,13:30:13,R.h.a.s.a. - Pobater,755004738,DON PACHECO,365.7,DelGuazu
+2026-12-12,13:30:13,Esso S.a.p.a.,701137000,PUNTA PIRAMIDES,449.9,DelGuazu
+2026-12-12,13:30:13,Terminal Portuaria Del Guazú,311001248,,462.5,Braga
+2026-12-12,13:30:13,Terminal Zarate S.A.,255806288,,109.7,Braga
+2026-12-12,13:30:13,Puerto Dock Sud,352001682,,196.3,Braga
+2026-12-12,13:30:13,Esso S.a.p.a.,701137000,PUNTA PIRAMIDES,449.9,Braga
