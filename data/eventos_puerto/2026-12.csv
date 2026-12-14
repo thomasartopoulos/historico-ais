@@ -146447,3 +146447,69 @@ fecha,hora,puerto,mmsi,nombre,distancia_m,zona
 2026-12-14,17:40:09,Terminal Zarate S.A.,636025361,MSC RUTH F,98.2,DelGuazu
 2026-12-14,17:40:09,R.h.a.s.a. - Pobater,701006513,AMANCAY,157.2,DelGuazu
 2026-12-14,17:40:09,Puerto Dock Sud,701124000,,200.5,Braga
+2026-12-14,17:50:11,Cargill S.A. Punta Alvear,355174000,,113.4,SanLorenzo
+2026-12-14,17:50:11,Puerto Villa Constitución Unidad II,477151900,,150.7,SanLorenzo
+2026-12-14,17:50:11,Aceitera General Deheza,314162000,AMARA,213.6,SanLorenzo
+2026-12-14,17:50:11,Petrobras - Oil Combustible,701138000,POLARIS,164.8,SanLorenzo
+2026-12-14,17:50:11,Terminal 6 S.A. Muelle Norte,352005738,NORSE ZEALAND,184.9,SanLorenzo
+2026-12-14,17:50:11,Molinos Rí­o De La Plata,701001307,MAX DREAM,49.5,SanLorenzo
+2026-12-14,17:50:11,Molinos Rí­o De La Plata,312845000,MY LAMA,373.8,SanLorenzo
+2026-12-14,17:50:11,Louis Dreyfus y Cia. Ltda. Timbúes,352004705,MERCURY ISLAND,353.3,SanLorenzo
+2026-12-14,17:50:11,Puerto Rosario S. A. Terminal 1,256654000,SANTA VENERA,84.2,SanLorenzo
+2026-12-14,17:50:11,Cofco Internacional Argentina S.A.,538007847,EKATERINI,162.5,SanLorenzo
+2026-12-14,17:50:11,Bunge - La Plata Cereal S.A.,205420000,GOLDEN FORTUNE,187.4,SanLorenzo
+2026-12-14,17:50:11,Puerto San Lorenzo,246894000,HANZE GDANSK,99.4,SanLorenzo
+2026-12-14,17:50:11,Asociación de Cooperativas Argentina,538007660,ADVENTURER,192.6,SanLorenzo
+2026-12-14,17:50:11,Terminal 6 S.A. Muelle Sur,212921000,PANAMAX CHRISTINA,160.5,SanLorenzo
+2026-12-14,17:50:11,Cargill S.A. Muelle Quebracho,563340200,CL YELLOWSTONE,185.0,SanLorenzo
+2026-12-14,17:50:11,Vicentin S.A.I.C,229623000,ANDREAS PETRAKIS,163.5,SanLorenzo
+2026-12-14,17:50:11,Bunge - La Plata Cereal S.A. Muelle Dempa,538010087,V BROS,132.6,SanLorenzo
+2026-12-14,17:50:11,Terminal Chacabuco YPF,701098000,PUNTA MEDANOS,91.7,SanLorenzo
+2026-12-14,17:50:11,Central Termoeléctrica Timbués Renova,249827000,SEAJOURNEY,267.5,SanLorenzo
+2026-12-14,17:50:11,Central Termoeléctrica Timbués Renova,352002453,MINIMATA,167.3,SanLorenzo
+2026-12-14,17:50:11,Cargill S.A. Villa Gdor. Gálvez,636025556,CELERINA,277.1,SanLorenzo
+2026-12-14,17:50:11,Yeruvá S.A.,701006900,DON MARIO I,79.1,SanLorenzo
+2026-12-14,17:50:11,Molinos Rí­o De La Plata,701006310,ARGENTINO I,104.3,SanLorenzo
+2026-12-14,17:50:11,Unidad VII Servicios Portuarios S.A.,209485000,MEGALOHARI,98.3,SanLorenzo
+2026-12-14,17:50:11,Puerto Diamante,701006803,ANTONIO PUGLIESE,453.2,SanLorenzo
+2026-12-14,17:50:11,Zona Franca Boliviana,701001404,GUAZU PUCU,171.2,SanLorenzo
+2026-12-14,17:50:11,Terminal 6 S.A. Muelle Norte,352005738,,185.1,Rosario
+2026-12-14,17:50:11,Louis Dreyfus y Cia. Ltda. Timbúes,352004705,,352.8,Rosario
+2026-12-14,17:50:11,Puerto San Lorenzo,246894000,HANZE GDANSK,98.8,Rosario
+2026-12-14,17:50:11,Terminal Chacabuco YPF,701001114,IGUAZU,118.3,Rosario
+2026-12-14,17:50:11,Cargill S.A. Villa Gdor. Gálvez,636025556,CELERINA,279.5,Rosario
+2026-12-14,17:50:11,Puerto Diamante,701006803,,453.0,Rosario
+2026-12-14,17:50:11,Cargill S.A. Punta Alvear,355174000,APOGEE SPIRIT,112.6,Rosario
+2026-12-14,17:50:11,Aceitera General Deheza,314162000,AMARA,213.6,Rosario
+2026-12-14,17:50:11,Petrobras - Oil Combustible,701138000,POLARIS,164.8,Rosario
+2026-12-14,17:50:11,Molinos Rí­o De La Plata,701001307,MAX DREAM,49.5,Rosario
+2026-12-14,17:50:11,Molinos Rí­o De La Plata,312845000,MY LAMA,373.8,Rosario
+2026-12-14,17:50:11,Puerto Rosario S. A. Terminal 1,256654000,SANTA VENERA,84.2,Rosario
+2026-12-14,17:50:11,Cofco Internacional Argentina S.A.,538007847,,162.5,Rosario
+2026-12-14,17:50:11,Bunge - La Plata Cereal S.A.,205420000,GOLDEN FORTUNE,187.4,Rosario
+2026-12-14,17:50:11,Asociación de Cooperativas Argentina,538007660,ADVENTURER,192.6,Rosario
+2026-12-14,17:50:11,Terminal 6 S.A. Muelle Sur,212921000,PANAMAX CHRISTINA,160.5,Rosario
+2026-12-14,17:50:11,Cargill S.A. Muelle Quebracho,563340200,CL YELLOWSTONE,185.0,Rosario
+2026-12-14,17:50:11,Vicentin S.A.I.C,229623000,ANDREAS PETRAKIS,163.5,Rosario
+2026-12-14,17:50:11,Bunge - La Plata Cereal S.A. Muelle Dempa,538010087,V BROS,132.6,Rosario
+2026-12-14,17:50:11,Terminal Chacabuco YPF,701098000,,91.7,Rosario
+2026-12-14,17:50:11,Central Termoeléctrica Timbués Renova,249827000,SEAJOURNEY,267.5,Rosario
+2026-12-14,17:50:11,Louis Dreyfus y Cia. Ltda. Muelle Aceitero,311001145,UNITY LIGHT,224.3,Rosario
+2026-12-14,17:50:11,Puerto Villa Constitución Unidad II,701006679,COOPOR ESTIBADOR I,64.4,Rosario
+2026-12-14,17:50:11,Toepfer International Argentina S.r.l.,701006354,,237.7,Rosario
+2026-12-14,17:50:11,Yeruvá S.A.,701006900,DON MARIO I,79.1,Rosario
+2026-12-14,17:50:11,Molinos Rí­o De La Plata,701006310,ARGENTINO I,104.3,Rosario
+2026-12-14,17:50:11,Unidad VII Servicios Portuarios S.A.,209485000,MEGALOHARI,98.3,Rosario
+2026-12-14,17:50:11,Zona Franca Boliviana,701001404,GUAZU PUCU,171.2,Rosario
+2026-12-14,17:50:11,Esso S.a.p.a.,636014262,SAN SAN H,446.0,DelGuazu
+2026-12-14,17:50:11,Delta Dock S.A.,356073000,BRASILIA HIGHWAY,345.6,DelGuazu
+2026-12-14,17:50:11,Vitco S.A.,538006545,CHEMTRANS MOBILE,171.7,DelGuazu
+2026-12-14,17:50:11,Puerto Campana,305669000,UNISTREAM,60.8,DelGuazu
+2026-12-14,17:50:11,Siderca S.A.,212432000,BLUE BOSPORUS,378.4,DelGuazu
+2026-12-14,17:50:11,Terminal Portuaria Del Guazú,636013854,MARCO,368.7,DelGuazu
+2026-12-14,17:50:11,Delta Dock S.A.,352004080,DUCHESS LILY,135.6,DelGuazu
+2026-12-14,17:50:11,Terminal Zarate S.A.,636025361,MSC RUTH F,98.3,DelGuazu
+2026-12-14,17:50:11,R.h.a.s.a. - Pobater,701006318,,159.8,DelGuazu
+2026-12-14,17:50:11,R.h.a.s.a. - Pobater,701006513,AMANCAY,157.7,DelGuazu
+2026-12-14,17:50:11,Esso S.a.p.a.,538009801,HELIOS,188.3,DelGuazu
+2026-12-14,17:50:11,R.h.a.s.a. - Pobater,701006513,,158.3,Braga
