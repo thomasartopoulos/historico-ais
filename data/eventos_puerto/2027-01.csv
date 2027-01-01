@@ -6526,3 +6526,50 @@ fecha,hora,puerto,mmsi,nombre,distancia_m,zona
 2027-01-01,18:20:15,Puerto Dock Sud,701138000,POLARIS,186.8,Braga
 2027-01-01,18:20:15,Terminal Zarate S.A.,305030000,,148.5,Braga
 2027-01-01,18:20:15,Maripasa S.A.,701137000,,164.0,Braga
+2027-01-01,18:31:01,Toepfer International Argentina S.r.l.,352006443,,324.2,SanLorenzo
+2027-01-01,18:31:01,Louis Dreyfus y Cia. Ltda. Muelle Aceitero,538005964,MERCHIA,210.7,SanLorenzo
+2027-01-01,18:31:01,Cofco S.A.,352001185,THESEUS I,150.4,SanLorenzo
+2027-01-01,18:31:01,Muelle Alumbrera,538012887,YANGON,186.7,SanLorenzo
+2027-01-01,18:31:01,Terminal Chacabuco YPF,701098000,PUNTA MEDANOS,94.2,SanLorenzo
+2027-01-01,18:31:01,Terminal Chacabuco YPF,701001114,IGUAZU,118.4,SanLorenzo
+2027-01-01,18:31:01,Terminal 6 S.A. Muelle Sur,314695000,OHIRAYAMA,118.0,SanLorenzo
+2027-01-01,18:31:01,Cargill S.A. Villa Gdor. Gálvez,352002017,SOUNION,322.2,SanLorenzo
+2027-01-01,18:31:01,Shell C.a.p.s.a.,701124000,JULIO A,176.7,SanLorenzo
+2027-01-01,18:31:01,Toepfer International Argentina S.r.l.,636023029,RED AZALEA,149.5,SanLorenzo
+2027-01-01,18:31:01,Cargill S.A. Muelle Quebracho,311001163,MYTIKAS,209.0,SanLorenzo
+2027-01-01,18:31:01,Louis Dreyfus y Cia. Ltda. Timbúes,257474670,SPAR POLLUX,360.9,SanLorenzo
+2027-01-01,18:31:01,Molinos Rí­o De La Plata,413700150,JIN HAI HE,378.2,SanLorenzo
+2027-01-01,18:31:01,Aceitera General Deheza,636019184,PSARROS D,247.1,SanLorenzo
+2027-01-01,18:31:01,Terminal Chacabuco YPF,701001324,HALCON,112.9,SanLorenzo
+2027-01-01,18:31:01,YPF Fluvial,701001056,ENRICO H,116.3,SanLorenzo
+2027-01-01,18:31:01,Puerto Rosario S. A. Terminal 1,255915644,NORDCHEETAH,89.9,SanLorenzo
+2027-01-01,18:31:01,Puerto San Lorenzo,212759000,IOLE R,105.4,SanLorenzo
+2027-01-01,18:31:01,Puerto Diamante,701006803,ANTONIO PUGLIESE,462.2,SanLorenzo
+2027-01-01,18:31:01,Cofco S.A.,701006396,VB RECOLETA,222.9,SanLorenzo
+2027-01-01,18:31:01,Asociación de Cooperativas Argentina,477957200,JIN LI,209.7,SanLorenzo
+2027-01-01,18:31:01,YPF Fluvial,701001056,ENRICO H,115.4,Rosario
+2027-01-01,18:31:01,Puerto San Nicolás,311002201,,87.6,Rosario
+2027-01-01,18:31:01,Louis Dreyfus y Cia. Ltda. Muelle Aceitero,538005964,MERCHIA,210.7,Rosario
+2027-01-01,18:31:01,Cofco S.A.,352001185,THESEUS I,150.4,Rosario
+2027-01-01,18:31:01,Terminal Chacabuco YPF,701001114,IGUAZU,118.4,Rosario
+2027-01-01,18:31:01,Puerto Villa Constitución Unidad III,701006107,BENICIO S,80.3,Rosario
+2027-01-01,18:31:01,Terminal 6 S.A. Muelle Sur,314695000,OHIRAYAMA,118.0,Rosario
+2027-01-01,18:31:01,Cargill S.A. Villa Gdor. Gálvez,352002017,SOUNION,322.2,Rosario
+2027-01-01,18:31:01,Shell C.a.p.s.a.,701124000,,176.7,Rosario
+2027-01-01,18:31:01,Toepfer International Argentina S.r.l.,636023029,RED AZALEA,149.5,Rosario
+2027-01-01,18:31:01,Cargill S.A. Muelle Quebracho,311001163,MYTIKAS,209.0,Rosario
+2027-01-01,18:31:01,Louis Dreyfus y Cia. Ltda. Timbúes,257474670,SPAR POLLUX,360.9,Rosario
+2027-01-01,18:31:01,Molinos Rí­o De La Plata,413700150,JIN HAI HE,378.2,Rosario
+2027-01-01,18:31:01,Aceitera General Deheza,636019184,PSARROS D,247.1,Rosario
+2027-01-01,18:31:01,Puerto Rosario S. A. Terminal 1,255915644,NORDCHEETAH,89.9,Rosario
+2027-01-01,18:31:01,Puerto San Lorenzo,212759000,IOLE R,105.4,Rosario
+2027-01-01,18:31:01,Puerto Villa Constitución Unidad II,701006679,COOPOR ESTIBADOR I,73.0,Rosario
+2027-01-01,18:31:01,Cofco S.A.,701006396,VB RECOLETA,222.9,Rosario
+2027-01-01,18:31:01,Delta Dock S.A.,563283800,ISE HARMONY,130.4,DelGuazu
+2027-01-01,18:31:01,Euroamercia S.A.,538012497,,154.1,DelGuazu
+2027-01-01,18:31:01,Terminal Zarate S.A.,305030000,BBC RHONETAL,142.0,DelGuazu
+2027-01-01,18:31:01,Puerto Zárate,356073000,BRASILIA HIGHWAY,175.8,DelGuazu
+2027-01-01,18:31:01,Terminal Portuaria Del Guazú,755039000,RE CAVALIER I,227.6,DelGuazu
+2027-01-01,18:31:01,Siderca S.A.,371355000,,406.3,Braga
+2027-01-01,18:31:01,Puerto Dock Sud,701138000,POLARIS,185.3,Braga
+2027-01-01,18:31:01,Puerto Zárate,356073000,,175.8,Braga
